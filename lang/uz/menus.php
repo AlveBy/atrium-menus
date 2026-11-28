@@ -38,4 +38,11 @@ return [
     'builder' => [
         'label' => 'Menyu',
     ],
+    'places' => [
+        'errors' => [
+            'menu' => 'Menyuni tanlang.',
+            'title' => '255 belgidan oshmaydigan nom yozing.',
+            'place' => 'Menyudagi o‘rin noto‘g‘ri ko‘rsatilgan.',
+        ],
+    ],
 ];

@@ -38,4 +38,11 @@ return [
     'builder' => [
         'label' => 'Menú',
     ],
+    'places' => [
+        'errors' => [
+            'menu' => 'Elija un menú.',
+            'title' => 'Escriba un título de hasta 255 caracteres.',
+            'place' => 'El lugar en el menú no es válido.',
+        ],
+    ],
 ];
