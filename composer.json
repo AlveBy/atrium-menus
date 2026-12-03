@@ -50,6 +50,7 @@
             "resources": [
                 "Atrium\\Menus\\Models\\Menu"
             ],
+            "menu": {"icon": "menu"},
             "migrations": "database/migrations",
             "demo": "Atrium\\Menus\\Database\\MenusDemoSeeder"
         },
