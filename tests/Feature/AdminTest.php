@@ -58,7 +58,7 @@ final class AdminTest extends TestCase
                 ],
             ])
             ->assertSessionDoesntHaveErrors()
-            ->assertRedirect(route('admin.menus.index'));
+            ->assertRedirect(route('admin.menus.edit', Menu::query()->sole()));
 
         $menu = Menu::query()->sole();
         $this->assertNull($menu->language);
